@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A breadboard binary adder with push-button inputs and an LED readout.">
+  <title>LED Binary Adder | Christian Arroyo</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .adder { max-width: 1080px; margin: auto; padding: clamp(1.25rem, 5vw, 4rem); }
+    .adder a { color: #a6eaff; }
+    .adder a:focus-visible { outline: 2px solid #a6eaff; outline-offset: 5px; }
+    .adder-header { margin: clamp(2rem, 6vw, 4rem) 0 1.75rem; }
+    .adder h1 { font-size: clamp(2.6rem, 8vw, 6rem); letter-spacing: -.055em; line-height: .98; margin: .3em 0; }
+    .adder h2 { font-size: clamp(1.6rem, 4vw, 2.4rem); line-height: 1.1; margin: 0 0 .65rem; }
+    .adder p:not(.eyebrow) { max-width: 62ch; color: #b5bfd4; }
+    .adder section { margin-top: clamp(2.5rem, 7vw, 4.5rem); }
+    .adder figure { margin: 1.25rem 0 0; min-width: 0; }
+    .adder figure a { display: block; }
+    .adder img { display: block; width: 100%; height: auto; border: 1px solid #344057; border-radius: .85rem; }
+    .adder figcaption { margin-top: .6rem; color: #b5bfd4; font-size: .94rem; }
+    .demo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    .adder .diagram { max-width: 800px; }
+    .adder-home { display: inline-block; margin: 2.5rem 0 0; }
+    @media (max-width: 640px) { .demo-grid { grid-template-columns: 1fr; gap: 0; } }
+  </style>
+</head>
+<body>
+  <main class="adder">
+    <a href="index.html#projects">← Back to projects</a>
+    <header class="adder-header">
+      <p class="eyebrow">Hardware project / Digital logic</p>
+      <h1>LED Binary Adder<span class="gradient-text">.</span></h1>
+      <!-- EDIT: Replace this introduction with your own summary. -->
+      <p>A breadboard circuit that adds two four-bit binary numbers and shows the result on five LEDs.</p>
+    </header>
+
+    <section aria-labelledby="overview">
+      <h2 id="overview">Project overview</h2>
+      <!-- EDIT: Add your design goals, build process, or what you learned. -->
+      <p>Two groups of four push buttons set the input bits. XOR, AND, and OR gates calculate the sum and pass the carry from one stage to the next. The fifth LED shows the final carry.</p>
+      <figure>
+        <img src="led-adder-overview.jpg" alt="Overhead view of the breadboard showing eight push buttons, logic chips, wiring, and five blue LEDs." width="4000" height="2252">
+        <figcaption>Overhead view of the completed build.</figcaption>
+      </figure>
+    </section>
+
+    <section aria-labelledby="demo">
+      <h2 id="demo">Demonstration</h2>
+      <div class="demo-grid">
+        <figure>
+          <img src="led-adder-demo-01.jpg" alt="Angled view of the adder with none of the blue output LEDs lit." width="4000" height="2252" loading="lazy">
+          <figcaption>01 / Prototype with no output LEDs illuminated.</figcaption>
+        </figure>
+        <figure>
+          <img src="led-adder-demo-02.jpg" alt="A hand presses input buttons and two blue output LEDs light up." width="4000" height="2252" loading="lazy">
+          <figcaption>02 / Applying button inputs lights up the LEDs for the result.</figcaption>
+        </figure>
+      </div>
+      <!-- Optional video: Add a video element or embed here when you have a clip. -->
+    </section>
+
+    <section aria-labelledby="schematic">
+      <h2 id="schematic">Hand-drawn circuit diagram</h2>
+      <p>The left side shows how the adder stages connect. The right side maps the logic chips, button inputs, and LED outputs.</p>
+      <figure class="diagram">
+        <a href="led-adder-circuit-diagram.jpg" aria-label="Open the full-size circuit diagram">
+          <img src="led-adder-circuit-diagram.jpg" alt="Hand-drawn schematic of four adder stages and the wiring for the input switches, gate ICs, and LED outputs." width="1856" height="1820" loading="lazy">
+        </a>
+        <figcaption>Select the drawing to view it at full size.</figcaption>
+      </figure>
+    </section>
+
+    <a class="adder-home" href="index.html#projects">← Back to projects</a>
+  </main>
+</body>
+</html>
