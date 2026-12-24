@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Computer Engineering student portfolio showcasing engineering, software, and embedded systems projects." />
+  <title>Your Name | Computer Engineering Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">YOUR<span>NAME</span><b>.</b></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact" class="nav-contact">Contact <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> COMPUTER ENGINEERING STUDENT</p>
+        <h1>Building ideas<br />into <span class="gradient-text">technology.</span></h1>
+        <p class="hero-description">
+          Hi, I'm <strong>Your Name</strong>. I'm a computer engineering student interested in
+          embedded systems, software development, robotics, and building things that solve real problems.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
+          <a class="button button-secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-meta">
+          <span>Based in New York</span><span class="meta-divider">/</span><span>Open to opportunities</span>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Decorative computer engineering graphic">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="chip">
+          <div class="chip-top"><span></span><span></span><span></span></div>
+          <div class="chip-core">CE<span>_</span></div>
+          <div class="chip-label">ENGINEERING / 001</div>
+        </div>
+        <div class="float-tag tag-python">Python</div>
+        <div class="float-tag tag-cpp">C++</div>
+        <div class="float-tag tag-iot">Embedded systems</div>
+        <div class="visual-caption">HARDWARE <span>×</span> SOFTWARE</div>
+      </div>
+    </section>
+
+    <section class="about section container" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">01 / ABOUT</p>
+        <h2>A little about <span class="gradient-text">me.</span></h2>
+      </div>
+      <div class="about-grid">
+        <p class="about-lead">
+          I enjoy working at the intersection of hardware and software—taking an idea,
+          figuring out how to make it work, and learning something new along the way.
+        </p>
+        <div class="about-details">
+          <p>
+            I'm currently studying Computer Engineering and developing experience through
+            class projects, personal experiments, and hands-on engineering work. My interests
+            include microcontrollers, robotics, programming, computer systems, and networking.
+          </p>
+          <p>
+            This portfolio is a place to document what I build, what I learn, and what I want
+            to explore next. I'll keep adding projects as I continue developing my skills.
+          </p>
+          <a class="text-link" href="#contact">Let's connect <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section-heading projects-heading">
+          <div>
+            <p class="eyebrow">02 / SELECTED WORK</p>
+            <h2>Projects & <span class="gradient-text">experiments.</span></h2>
+          </div>
+          <p class="section-note">A selection of engineering and programming work. More coming soon.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card project-featured">
+            <div class="project-art art-cart">
+              <div class="art-grid"></div>
+              <div class="cart-illustration"><span class="cart-basket"></span><span class="cart-handle"></span><i></i><i></i></div>
+              <span class="art-label">ROBOTICS / EMBEDDED</span>
+              <span class="art-number">01</span>
+            </div>
+            <div class="project-info">
+              <div class="project-topline"><span>Senior Design</span><span>Hardware + Software</span></div>
+              <h3>Autonomous Shopping Cart</h3>
+              <p>A cart designed to follow a shopper and help navigate a store, combining sensing, embedded control, and a user-facing interface.</p>
+              <div class="tags"><span>Ultrasonic Sensors</span><span>Embedded Systems</span><span>Robotics</span></div>
+              <a class="project-link" href="#" data-placeholder-link>Project details <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-art art-led">
+              <div class="led-matrix" aria-hidden="true"></div>
+              <span class="art-label">ARDUINO / PYTHON</span>
+              <span class="art-number">02</span>
+            </div>
+            <div class="project-info">
+              <div class="project-topline"><span>Embedded Project</span><span>Electronics</span></div>
+              <h3>LED Matrix: Sound & Motion</h3>
+              <p>A Python-to-Arduino media system for loading and displaying images and animations on an LED matrix.</p>
+              <div class="tags"><span>Arduino</span><span>Python</span><span>Serial</span></div>
+              <a class="project-link" href="#" data-placeholder-link>Project details <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-art art-game">
+              <div class="game-screen"><span class="pixel-player"></span><span class="platform platform-a"></span><span class="platform platform-b"></span><span class="game-sun"></span></div>
+              <span class="art-label">PYTHON / GAME DEV</span>
+              <span class="art-number">03</span>
+            </div>
+            <div class="project-info">
+              <div class="project-topline"><span>Software Project</span><span>Programming</span></div>
+              <h3>2D Platform Fighting Game</h3>
+              <p>A simple fighting-platform game exploring game loops, player input, collision detection, and object-oriented programming.</p>
+              <div class="tags"><span>Python</span><span>Pygame</span><span>OOP</span></div>
+              <a class="project-link" href="#" data-placeholder-link>Project details <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-art art-network">
+              <svg viewBox="0 0 500 260" role="img" aria-label="Abstract network node diagram">
+                <g class="network-lines">
+                  <path d="M75 130 L190 65 L315 110 L425 45 M75 130 L190 205 L315 110 L425 205 M190 65 L190 205 M315 110 L425 45 M315 110 L425 205"/>
+                </g>
+                <g class="network-nodes">
+                  <circle cx="75" cy="130" r="13"/><circle cx="190" cy="65" r="13"/><circle cx="190" cy="205" r="13"/><circle cx="315" cy="110" r="17"/><circle cx="425" cy="45" r="13"/><circle cx="425" cy="205" r="13"/>
+                </g>
+              </svg>
+              <span class="art-label">NETWORKING / SIMULATION</span>
+              <span class="art-number">04</span>
+            </div>
+            <div class="project-info">
+              <div class="project-topline"><span>Coursework</span><span>Systems</span></div>
+              <h3>Network Simulation</h3>
+              <p>Modeling network behavior and queueing systems, including routing paths, traffic flow, and simulation logic.</p>
+              <div class="tags"><span>OMNeT++</span><span>C++</span><span>Networking</span></div>
+              <a class="project-link" href="#" data-placeholder-link>Project details <span>↗</span></a>
+            </div>
+          </article>
+        </div>
+        <p class="edit-note"><span>✳</span> These are starter descriptions. Update them to accurately reflect your individual contributions and link each card to its repository or project write-up.</p>
+      </div>
+    </section>
+
+    <section class="skills section container" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">03 / TOOLKIT</p>
+        <h2>Tools of the <span class="gradient-text">trade.</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-group"><span class="skill-icon">⌘</span><h3>Programming</h3><p>Python · C++ · JavaScript</p></div>
+        <div class="skill-group"><span class="skill-icon">▦</span><h3>Hardware</h3><p>Arduino · Microcontrollers · Sensors</p></div>
+        <div class="skill-group"><span class="skill-icon">⌁</span><h3>Tools & Platforms</h3><p>Git · GitHub · PyCharm · VS Code</p></div>
+        <div class="skill-group"><span class="skill-icon">◎</span><h3>Areas of Interest</h3><p>Embedded Systems · Robotics · Networking</p></div>
+      </div>
+      <p class="edit-note">Only list technologies and skills you can comfortably discuss in an interview. Add or remove items as your experience grows.</p>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container contact-inner">
+        <p class="eyebrow">04 / CONTACT</p>
+        <h2>Have a project or<br />opportunity in <span class="gradient-text">mind?</span></h2>
+        <p class="contact-copy">I'm always interested in connecting with people working on interesting technology and engineering projects.</p>
+        <a class="email-link" href="mailto:your.email@example.com">your.email@example.com <span>↗</span></a>
+        <div class="social-links">
+          <a href="https://github.com/yourusername" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/yourusername/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="#home">Back to top ↑</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Your Name</span>
+      <span>Designed & built with curiosity.</span>
+    </div>
+  </footer>
+</body>
+</html>
