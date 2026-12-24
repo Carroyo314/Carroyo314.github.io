@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="King of Platforms, a 2D platform fighting game project.">
+  <title>King of Platforms | Christian Arroyo</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .case-study { max-width: 1040px; margin: auto; padding: clamp(1.25rem, 5vw, 4rem); }
+    .case-study a { color: #a6eaff; }
+    .case-study a:focus-visible { outline: 2px solid #a6eaff; outline-offset: 5px; }
+    .case-hero { padding: clamp(2rem, 6vw, 4rem) 0; border-bottom: 1px solid #344057; }
+    .case-hero h1 { font-size: clamp(2.8rem, 8vw, 6rem); letter-spacing: -.055em; line-height: .98; margin: .3em 0; }
+    .case-description { max-width: 58ch; color: #b5bfd4; font-size: clamp(1rem, 2.4vw, 1.2rem); }
+    .case-block { margin-top: clamp(2.25rem, 6vw, 4rem); }
+    .case-block h2 { font-size: clamp(1.6rem, 4vw, 2.4rem); margin: 0 0 .65rem; }
+    .case-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+    .case-grid figure { margin: 0; }
+    .media-slot { display: grid; place-content: center; gap: .4rem; text-align: center; min-height: 150px; aspect-ratio: 16 / 9; border: 1px dashed #576580; border-radius: .8rem; padding: 1rem; background: #141b2a; color: #b5bfd4; }
+    .media-slot strong { color: #eef4ff; }
+    .case-study figcaption { margin-top: .5rem; color: #b5bfd4; }
+    .case-study img, .case-study video, .case-study iframe { display: block; width: 100%; border-radius: .8rem; }
+    .case-study iframe { border: 0; aspect-ratio: 16 / 9; }
+    .case-end { display: block; margin-top: 3rem; }
+    @media (max-width: 620px) { .case-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main class="case-study">
+    <a href="index.html#projects">← Back to projects</a>
+    <header class="case-hero">
+      <p class="eyebrow">Software project / Python &amp; Pygame</p>
+      <h1>King of Platforms<span class="gradient-text">.</span></h1>
+      <!-- EDIT INTRO: Replace the following paragraph with your own project summary. -->
+      <p class="case-description">A two-player 2D platform fighting game built with Python and Pygame.</p>
+    </header>
+
+    <section class="case-block" aria-labelledby="overview">
+      <h2 id="overview">Project overview</h2>
+      <!-- EDIT OVERVIEW: Explain how to play, what makes the game different, and what your team set out to build. -->
+      <p class="case-description">Project write-up coming soon.</p>
+    </section>
+
+    <section class="case-block" aria-labelledby="role">
+      <h2 id="role">My contribution</h2>
+      <!-- EDIT CONTRIBUTION: Describe the features you worked on, an engineering challenge, and what you learned. -->
+      <p class="case-description">Development notes coming soon.</p>
+    </section>
+
+    <section class="case-block" aria-labelledby="screenshots">
+      <h2 id="screenshots">Screenshots</h2>
+      <div class="case-grid">
+        <figure>
+          <!-- ADD AN IMAGE: Upload it to the repository and replace the media-slot div with:
+          <img src="assets/platformer/character-select.jpg" alt="Character selection screen" loading="lazy">
+          Then update the caption below. -->
+          <div class="media-slot"><strong>Character select</strong><span>Screenshot coming soon</span></div>
+          <figcaption>Choosing a fighter.</figcaption>
+        </figure>
+        <figure>
+          <!-- ADD AN IMAGE: Replace the div with:
+          <img src="assets/platformer/match.jpg" alt="Two fighters in a match" loading="lazy">
+          Then update the caption below. -->
+          <div class="media-slot"><strong>In-game action</strong><span>Screenshot coming soon</span></div>
+          <figcaption>A match in progress.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="case-block" aria-labelledby="video">
+      <h2 id="video">Demo video</h2>
+      <!-- ADD A VIDEO: Replace the media-slot div with an uploaded MP4, for example:
+      <video controls preload="metadata">
+        <source src="assets/platformer/demo.mp4" type="video/mp4">
+      </video>
+      Or use a YouTube embed copied from Share > Embed. Include captions if the demo has speech. -->
+      <div class="media-slot"><strong>Gameplay walkthrough</strong><span>Video coming soon</span></div>
+    </section>
+
+    <a class="case-end" href="index.html#projects">← Back to projects</a>
+  </main>
+</body>
+</html>
